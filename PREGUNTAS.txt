@@ -1,0 +1,18 @@
+¿Qué es una ruta (route) en Express?
+
+RTA: B. Una dirección que define cómo responde el servidor a una solicitud
+
+
+¿Qué método HTTP se usa normalmente para consultar información?
+
+RTA: B. GET
+
+
+¿Qué método HTTP se usa normalmente para enviar o registrar información?
+
+RTA: A. POST
+
+
+¿Qué significa API?
+
+RTA: B. Interfaz que permite que sistemas o aplicaciones se comuniquen entre sí
